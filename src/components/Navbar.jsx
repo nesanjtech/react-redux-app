@@ -6,6 +6,7 @@ const links = [
     ['/members', 'Members'],
     ['/counter', 'Counter'],
     ['/form', 'Register'],
+    ['/users', 'User'],
 ];
 
 const Navbar = () => {
